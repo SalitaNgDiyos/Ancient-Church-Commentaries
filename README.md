@@ -18,5 +18,5 @@ Public-domain, verse-by-verse Church Fathers and historical Christian commentari
 
 Use in Timotheos (**File → Modules → Download…**):
 ```
-https://raw.githubusercontent.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/main/catalog.json
+https://raw.githubusercontent.com/SalitaNgDiyos/Ancient-Church-Commentaries/main/catalog.json
 ```
