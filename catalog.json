@@ -1,0 +1,456 @@
+{
+  "name": "Church Fathers (Historical Christian Faith)",
+  "about": "Public-domain verse-by-verse commentaries from the Church Fathers & historical Christian writers (45 packs: Complete Set, 4 Era Packs, and Top 40 Major Authors; sourced from HistoricalChristianFaith/Commentaries-Database, updated 2027-01-01).",
+  "modules": [
+    {
+      "id": "hcf:HCF_Church_Fathers_Complete",
+      "title": "Church Fathers — Complete (Public Domain)",
+      "language": "English",
+      "description": "All public-domain Church Fathers & historical commentaries combined, chronological per verse · 130,346 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 64414978,
+      "file": "HCF_Church_Fathers_Complete.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Church_Fathers_Complete.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Era_Ante_Nicene",
+      "title": "Era · Ante-Nicene Fathers (AD 100–325)",
+      "language": "English",
+      "description": "Early Church Fathers before Nicaea (Irenaeus, Tertullian, Origen, Clement, Justin Martyr…) · 19,244 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 10255091,
+      "file": "HCF_Era_Ante_Nicene.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Era_Ante_Nicene.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Era_Nicene_Post_Nicene",
+      "title": "Era · Nicene & Post-Nicene Fathers (AD 326–750)",
+      "language": "English",
+      "description": "Golden age of patristic commentary (Chrysostom, Augustine, Jerome, Ambrose, Cyril, Athanasius…) · 93,998 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 47063614,
+      "file": "HCF_Era_Nicene_Post_Nicene.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Era_Nicene_Post_Nicene.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Era_Medieval",
+      "title": "Era · Medieval Commentators (AD 751–1500)",
+      "language": "English",
+      "description": "Medieval Christian commentators (Aquinas, Bede, Alcuin, Bernard, Glossa Ordinaria…) · 16,849 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 7454076,
+      "file": "HCF_Era_Medieval.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Era_Medieval.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Era_Reformation_Historic",
+      "title": "Era · Reformation & Historic (AD 1501+)",
+      "language": "English",
+      "description": "Public-domain Reformation and post-Reformation historical commentators · 255 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 100783,
+      "file": "HCF_Era_Reformation_Historic.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Era_Reformation_Historic.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Augustine_of_Hippo",
+      "title": "Augustine of Hippo (AD 430)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Augustine of Hippo · 15,149 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 8829692,
+      "file": "HCF_Author_Augustine_of_Hippo.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Augustine_of_Hippo.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_John_Chrysostom",
+      "title": "John Chrysostom (AD 407)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by John Chrysostom · 13,566 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 6919719,
+      "file": "HCF_Author_John_Chrysostom.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_John_Chrysostom.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Jerome",
+      "title": "Jerome (AD 420)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Jerome · 12,054 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 5484476,
+      "file": "HCF_Author_Jerome.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Jerome.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Theodoret_of_Cyrus",
+      "title": "Theodoret of Cyrus (AD 458)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Theodoret of Cyrus · 9,862 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 2752695,
+      "file": "HCF_Author_Theodoret_of_Cyrus.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Theodoret_of_Cyrus.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Ambrose_of_Milan",
+      "title": "Ambrose of Milan (AD 397)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Ambrose of Milan · 6,524 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 3716296,
+      "file": "HCF_Author_Ambrose_of_Milan.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Ambrose_of_Milan.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Bede",
+      "title": "Bede (AD 735)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Bede · 6,406 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 2348012,
+      "file": "HCF_Author_Bede.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Bede.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Origen_of_Alexandria",
+      "title": "Origen of Alexandria (AD 253)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Origen of Alexandria · 6,357 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 4600513,
+      "file": "HCF_Author_Origen_of_Alexandria.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Origen_of_Alexandria.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Theophylact_of_Ohrid",
+      "title": "Theophylact of Ohrid (AD 1107)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Theophylact of Ohrid · 5,702 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 1770597,
+      "file": "HCF_Author_Theophylact_of_Ohrid.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Theophylact_of_Ohrid.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Cyril_of_Alexandria",
+      "title": "Cyril of Alexandria (AD 444)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Cyril of Alexandria · 5,233 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 4181850,
+      "file": "HCF_Author_Cyril_of_Alexandria.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Cyril_of_Alexandria.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Tertullian",
+      "title": "Tertullian (AD 220)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Tertullian · 4,484 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 1788696,
+      "file": "HCF_Author_Tertullian.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Tertullian.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Bonaventure",
+      "title": "Bonaventure (AD 1257)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Bonaventure · 4,073 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 2234491,
+      "file": "HCF_Author_Bonaventure.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Bonaventure.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Gregory_the_Dialogist",
+      "title": "Gregory the Dialogist (AD 604)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Gregory the Dialogist · 3,893 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 3245122,
+      "file": "HCF_Author_Gregory_the_Dialogist.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Gregory_the_Dialogist.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Thomas_Aquinas",
+      "title": "Thomas Aquinas (AD 1274)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Thomas Aquinas · 3,047 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 1677310,
+      "file": "HCF_Author_Thomas_Aquinas.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Thomas_Aquinas.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Ambrosiaster",
+      "title": "Ambrosiaster (AD 384)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Ambrosiaster · 2,362 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 1557341,
+      "file": "HCF_Author_Ambrosiaster.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Ambrosiaster.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Oecumenius",
+      "title": "Oecumenius (AD 550)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Oecumenius · 1,885 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 672715,
+      "file": "HCF_Author_Oecumenius.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Oecumenius.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Cyprian",
+      "title": "Cyprian (AD 258)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Cyprian · 1,718 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 757349,
+      "file": "HCF_Author_Cyprian.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Cyprian.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Clement_of_Alexandria",
+      "title": "Clement of Alexandria (AD 215)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Clement of Alexandria · 1,665 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 523031,
+      "file": "HCF_Author_Clement_of_Alexandria.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Clement_of_Alexandria.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Ephrem_the_Syrian",
+      "title": "Ephrem the Syrian (AD 373)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Ephrem the Syrian · 1,592 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 357016,
+      "file": "HCF_Author_Ephrem_the_Syrian.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Ephrem_the_Syrian.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Athanasius_of_Alexandria",
+      "title": "Athanasius of Alexandria (AD 373)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Athanasius of Alexandria · 1,339 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 712229,
+      "file": "HCF_Author_Athanasius_of_Alexandria.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Athanasius_of_Alexandria.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Apostolic_Constitutions",
+      "title": "Apostolic Constitutions (AD 380)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Apostolic Constitutions · 1,297 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 386316,
+      "file": "HCF_Author_Apostolic_Constitutions.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Apostolic_Constitutions.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Eusebius_of_Caesarea",
+      "title": "Eusebius of Caesarea (AD 339)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Eusebius of Caesarea · 1,149 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 688155,
+      "file": "HCF_Author_Eusebius_of_Caesarea.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Eusebius_of_Caesarea.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Basil_of_Caesarea",
+      "title": "Basil of Caesarea (AD 379)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Basil of Caesarea · 1,101 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 614753,
+      "file": "HCF_Author_Basil_of_Caesarea.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Basil_of_Caesarea.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Gregory_of_Nyssa",
+      "title": "Gregory of Nyssa (AD 395)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Gregory of Nyssa · 1,089 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 626614,
+      "file": "HCF_Author_Gregory_of_Nyssa.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Gregory_of_Nyssa.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Irenaeus",
+      "title": "Irenaeus (AD 202)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Irenaeus · 1,021 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 475900,
+      "file": "HCF_Author_Irenaeus.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Irenaeus.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_John_Cassian",
+      "title": "John Cassian (AD 435)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by John Cassian · 1,016 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 678892,
+      "file": "HCF_Author_John_Cassian.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_John_Cassian.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Hilary_of_Poitiers",
+      "title": "Hilary of Poitiers (AD 367)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Hilary of Poitiers · 836 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 424848,
+      "file": "HCF_Author_Hilary_of_Poitiers.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Hilary_of_Poitiers.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Rabanus_Maurus",
+      "title": "Rabanus Maurus (AD 856)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Rabanus Maurus · 777 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 316011,
+      "file": "HCF_Author_Rabanus_Maurus.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Rabanus_Maurus.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Cyril_of_Jerusalem",
+      "title": "Cyril of Jerusalem (AD 386)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Cyril of Jerusalem · 761 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 272073,
+      "file": "HCF_Author_Cyril_of_Jerusalem.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Cyril_of_Jerusalem.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Berengaudus",
+      "title": "Berengaudus (AD 892)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Berengaudus · 748 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 303746,
+      "file": "HCF_Author_Berengaudus.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Berengaudus.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Hippolytus_of_Rome",
+      "title": "Hippolytus of Rome (AD 235)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Hippolytus of Rome · 643 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 285481,
+      "file": "HCF_Author_Hippolytus_of_Rome.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Hippolytus_of_Rome.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Leo_the_Great",
+      "title": "Leo the Great (AD 461)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Leo the Great · 574 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 265090,
+      "file": "HCF_Author_Leo_the_Great.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Leo_the_Great.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Gregory_of_Nazianzus",
+      "title": "Gregory of Nazianzus (AD 390)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Gregory of Nazianzus · 565 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 235361,
+      "file": "HCF_Author_Gregory_of_Nazianzus.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Gregory_of_Nazianzus.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Pseudo_Ignatius",
+      "title": "Pseudo-Ignatius (AD 400)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Pseudo-Ignatius · 541 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 111233,
+      "file": "HCF_Author_Pseudo_Ignatius.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Pseudo_Ignatius.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Philoxenus_of_Mabbug",
+      "title": "Philoxenus of Mabbug (AD 523)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Philoxenus of Mabbug · 532 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 186682,
+      "file": "HCF_Author_Philoxenus_of_Mabbug.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Philoxenus_of_Mabbug.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Macarius_of_Egypt",
+      "title": "Macarius of Egypt (AD 391)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Macarius of Egypt · 417 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 167915,
+      "file": "HCF_Author_Macarius_of_Egypt.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Macarius_of_Egypt.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Pseudo_Chrysostom",
+      "title": "Pseudo-Chrysostom (AD 500)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Pseudo-Chrysostom · 414 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 145704,
+      "file": "HCF_Author_Pseudo_Chrysostom.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Pseudo_Chrysostom.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Lucius_Caecilius_Firmianus_Lactantius",
+      "title": "Lucius Caecilius Firmianus Lactantius (AD 325)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Lucius Caecilius Firmianus Lactantius · 406 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 164722,
+      "file": "HCF_Author_Lucius_Caecilius_Firmianus_Lactantius.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Lucius_Caecilius_Firmianus_Lactantius.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Andreas_of_Caesarea",
+      "title": "Andreas of Caesarea (AD 614)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Andreas of Caesarea · 400 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 133378,
+      "file": "HCF_Author_Andreas_of_Caesarea.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Andreas_of_Caesarea.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Alcuin_of_York",
+      "title": "Alcuin of York (AD 804)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Alcuin of York · 398 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 143762,
+      "file": "HCF_Author_Alcuin_of_York.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Alcuin_of_York.cmt.twm.zip"
+    },
+    {
+      "id": "hcf:HCF_Author_Aphrahat_the_Persian_Sage",
+      "title": "Aphrahat the Persian Sage (AD 345)",
+      "language": "English",
+      "description": "Verse-by-verse commentary excerpts by Aphrahat the Persian Sage · 356 excerpts · updated 2027-01-01",
+      "licence": "Public Domain (via HistoricalChristian.Faith)",
+      "size": 151544,
+      "file": "HCF_Author_Aphrahat_the_Persian_Sage.cmt.twm.zip",
+      "url": "https://github.com/SalitaNgDiyos/Timotheos-Historical-Commentaries/releases/download/latest/HCF_Author_Aphrahat_the_Persian_Sage.cmt.twm.zip"
+    }
+  ]
+}
