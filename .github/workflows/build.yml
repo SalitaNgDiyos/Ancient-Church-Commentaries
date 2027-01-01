@@ -1,0 +1,57 @@
+name: Build Church Fathers Commentaries
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Weekly refresh on Sunday at 02:00 UTC
+    - cron: '0 2 * * 0'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Download latest commentaries.sqlite
+        run: |
+          curl -fSL -o commentaries.sqlite \
+            https://github.com/HistoricalChristianFaith/Commentaries-Database/releases/download/latest/commentaries.sqlite
+          ls -lh commentaries.sqlite
+
+      - name: Build .cmt.twm.zip modules and catalog.json
+        run: |
+          python3 build_modules.py commentaries.sqlite dist \
+            --release-base "https://github.com/${{ github.repository }}/releases/download/latest"
+          ls -lh dist/
+
+      - name: Publish GitHub Release (latest)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh release view latest >/dev/null 2>&1; then
+            gh release upload latest dist/*.zip dist/catalog.json --clobber
+          else
+            gh release create latest dist/*.zip dist/catalog.json \
+              --title "Church Fathers Commentaries (Latest)" \
+              --notes "Auto-built public-domain verse-by-verse Church Fathers commentaries (.cmt.twm.zip) for Timotheos Study Bible from HistoricalChristianFaith/Commentaries-Database."
+          fi
+
+      - name: Commit updated catalog.json to main
+        run: |
+          cp dist/catalog.json catalog.json
+          git config user.name "Bro. Ed"
+          git config user.email "46296587+SalitaNgDiyos@users.noreply.github.com"
+          git add catalog.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Church Fathers commentary catalog"
+            git push
+          fi
