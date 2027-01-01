@@ -1,4 +1,4 @@
-# Timotheos Historical Commentaries (Church Fathers)
+# Ancient Church Commentaries (Church Fathers)
 
 Public-domain, verse-by-verse Church Fathers and historical Christian commentaries packaged as `.cmt.twm.zip` modules for **[Timotheos Study Bible](https://github.com/SalitaNgDiyos/Timotheos-Study-Bible)** (Desktop and Android).
 
