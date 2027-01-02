@@ -97,39 +97,95 @@ def safe_url(u):
     return u if u.startswith(('http://', 'https://')) else ''
 
 
-def render_entry(row):
-    author = html.escape(row['author'])
-    ref_str = html.escape(row['ref_str'])
+def rtf_escape(s: str) -> str:
+    """Escape plain text for RTF using signed 16-bit \\uN? escapes for non-ASCII characters."""
+    s = html.unescape(str(s or ''))
+    out = []
+    for ch in s:
+        code = ord(ch)
+        if ch == '\\':
+            out.append('\\\\')
+        elif ch == '{':
+            out.append('\\{')
+        elif ch == '}':
+            out.append('\\}')
+        elif ch == '\r':
+            continue
+        elif ch == '\n':
+            out.append('\\line ')
+        elif 32 <= code <= 126:
+            out.append(ch)
+        elif code <= 0xFFFF:
+            signed = code if code <= 32767 else code - 65536
+            out.append(f'\\u{signed}?')
+        else:
+            # Encode astral plane code point as UTF-16 surrogate pair
+            u = code - 0x10000
+            hi = 0xD800 + (u >> 10)
+            lo = 0xDC00 + (u & 0x3FF)
+            out.append(f'\\u{hi - 65536}?\\u{lo - 65536}?')
+    return ''.join(out)
+
+
+def rtf_url(u: str) -> str:
+    return u.replace('\\', '\\\\').replace('"', '\\"').replace('{', '\\{').replace('}', '\\}')
+
+
+def render_entry_rtf(row, is_first=False):
+    author = rtf_escape(row['author'])
+    ref_str = rtf_escape(row['ref_str'])
     yr_str = fmt_year(row['year'])
-    yr_html = f'<span class="hcf-year">{html.escape(yr_str)}</span>' if yr_str else ''
-    body_text = str(row['txt'] or '').strip()
-    paras = [p.strip() for p in re.split(r'\n\s*\n', body_text) if p.strip()]
-    body_html = ''.join(f'<p>{html.escape(p).replace(chr(10), "<br>")}</p>' for p in paras)
-    src_title = str(row['source_title'] or '').strip()
-    src_url = safe_url(row['source_url'])
-    src_html = ''
-    if src_title and src_url:
-        src_html = f'<div class="hcf-src">Source: <a href="{html.escape(src_url, quote=True)}">{html.escape(src_title)} ↗</a></div>'
-    elif src_title:
-        src_html = f'<div class="hcf-src">Source: <i>{html.escape(src_title)}</i></div>'
-    elif src_url:
-        src_html = f'<div class="hcf-src">Source: <a href="{html.escape(src_url, quote=True)}">Original text ↗</a></div>'
-    return (
-        f'<div class="hcf-entry">'
-        f'<div class="hcf-head">'
-        f'<span class="hcf-who"><b class="hcf-author">{author}</b> <span class="hcf-ref">on {ref_str}</span></span>'
-        f'{yr_html}'
-        f'</div>'
-        f'<div class="hcf-body">{body_html}</div>'
-        f'{src_html}'
-        f'</div>'
+    yr_rtf = f'   \\cf3\\b\\fs18 [{rtf_escape(yr_str)}]\\b0\\fs22\\cf0' if yr_str else ''
+    prefix = '' if is_first else '\\pard\\sb40\\sa80\\cf2\\brdrb\\brdrs\\brdrw10\\brsp40 \\par'
+    header = (
+        f'{prefix}'
+        f'\\pard\\sb80\\sa60\\f1\\fs22 '
+        f'\\b {author}\\b0  '
+        f'\\cf2\\i\\fs19 on {ref_str}\\i0\\fs22\\cf0'
+        f'{yr_rtf}\\par'
     )
+    body_text = html.unescape(str(row['txt'] or '')).strip()
+    paras = [p.strip() for p in re.split(r'\n\s*\n', body_text) if p.strip()]
+    body_rtf = ''.join(f'\\pard\\sb40\\sa80\\f0\\fs21\\cf0 {rtf_escape(p)}\\par' for p in paras)
+
+    src_title = html.unescape(str(row['source_title'] or '')).strip()
+    src_url = safe_url(row['source_url'])
+    src_rtf = ''
+    if src_title and src_url:
+        src_rtf = (
+            f'\\pard\\sb20\\sa100\\f1\\fs18\\cf2 Source: '
+            f'{{\\field{{\\*\\fldinst{{HYPERLINK "{rtf_url(src_url)}"}}}}'
+            f'{{\\fldrslt{{\\cf4\\ul {rtf_escape(src_title)} \\u8599?\\ulnone\\cf0}}}}}}'
+            f'\\cf0\\par'
+        )
+    elif src_title:
+        src_rtf = f'\\pard\\sb20\\sa100\\f1\\fs18\\cf2 Source: \\i {rtf_escape(src_title)}\\i0\\cf0\\par'
+    elif src_url:
+        src_rtf = (
+            f'\\pard\\sb20\\sa100\\f1\\fs18\\cf2 Source: '
+            f'{{\\field{{\\*\\fldinst{{HYPERLINK "{rtf_url(src_url)}"}}}}'
+            f'{{\\fldrslt{{\\cf4\\ul Original text \\u8599?\\ulnone\\cf0}}}}}}'
+            f'\\cf0\\par'
+        )
+    return header + body_rtf + src_rtf
+
+
+def build_rtf_doc(items: list) -> str:
+    # Color table: \cf1 dark ink, \cf2 muted gray, \cf3 warm gold/amber, \cf4 link blue
+    header = (
+        '{\\rtf1\\ansi\\ansicpg1252\\deff0'
+        '{\\fonttbl{\\f0 Georgia;}{\\f1 Segoe UI;}}'
+        '{\\colortbl;\\red30\\green30\\blue30;\\red115\\green120\\blue130;\\red175\\green110\\blue25;\\red45\\green110\\blue185;}'
+        '\\viewkind4\\uc1 '
+    )
+    body = ''.join(render_entry_rtf(it, is_first=(idx == 0)) for idx, it in enumerate(items))
+    return header + body + '}'
 
 
 def build_twm_zip(out_zip: Path, twm_name: str, title: str, abbrev: str, description: str, about: str, rows: list):
-    """Build a standard theWord/Timotheos .cmt.twm SQLite database and wrap it in a .zip."""
-    # Group by (bi, c1, v1, v2) so Timotheos's bible_refs matches verse ranges cleanly.
-    # For cross-chapter ranges, clamp tvi to v1 on c1 (or end of c1) while keeping full ref text in the entry header.
+    """Build a standard theWord/Timotheos .cmt.twm SQLite database (RTF content) and wrap it in a .zip."""
+    # Group by (bi, c1, v1, v2) so Timotheos/theWord bible_refs matches verse ranges cleanly.
+    # For cross-chapter ranges, clamp tvi to v1 on c1 while keeping full ref text in the entry header.
     grouped = collections.defaultdict(list)
     for r in rows:
         tvi = r['v2'] if r['c2'] == r['c1'] else r['v1']
@@ -153,7 +209,7 @@ def build_twm_zip(out_zip: Path, twm_name: str, title: str, abbrev: str, descrip
                 pid INTEGER DEFAULT 0,
                 subject TEXT,
                 rel_order INTEGER DEFAULT 0,
-                content_type TEXT DEFAULT 'html'
+                content_type TEXT DEFAULT 'rtf'
             );
             CREATE TABLE content (
                 topic_id INTEGER PRIMARY KEY,
@@ -174,7 +230,7 @@ def build_twm_zip(out_zip: Path, twm_name: str, title: str, abbrev: str, descrip
             ('title', title),
             ('abbrev', abbrev),
             ('type', '2'),
-            ('content.type', 'html'),
+            ('content.type', 'rtf'),
             ('description', description),
             ('author', 'HistoricalChristian.Faith (Public Domain)'),
             ('about', about),
@@ -183,7 +239,7 @@ def build_twm_zip(out_zip: Path, twm_name: str, title: str, abbrev: str, descrip
             ('secure', '0'),
             ('encrypted', '0'),
             ('version.major', '1'),
-            ('version.minor', '0'),
+            ('version.minor', '1'),
             ('version.date', today),
             ('schema.version', '1'),
         ]
@@ -199,9 +255,9 @@ def build_twm_zip(out_zip: Path, twm_name: str, title: str, abbrev: str, descrip
             items.sort(key=lambda x: (x['year'] if x['year'] is not None else 9999, x['author']))
             book_title = items[0]['book_title']
             subj = fmt_ref(book_title, ci, fvi, ci, tvi)
-            html_body = '<div class="hcf-stream">' + ''.join(render_entry(it) for it in items) + '</div>'
-            topic_rows.append((tid, 0, subj, tid, 'html'))
-            content_rows.append((tid, html_body, None))
+            rtf_body = build_rtf_doc(items)
+            topic_rows.append((tid, 0, subj, tid, 'rtf'))
+            content_rows.append((tid, rtf_body, None))
             ref_rows.append((tid, bi, ci, fvi, tvi))
 
         cur.executemany('INSERT INTO topics (id, pid, subject, rel_order, content_type) VALUES (?, ?, ?, ?, ?)', topic_rows)
